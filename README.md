@@ -18,11 +18,15 @@ AccrediTrack focuses on the **Management of Information (MOI)** chapter: **12 st
 
 | Executive dashboard | Evidence review and approval |
 |---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Evidence review](screenshots/evidence-review.png) |
+| ![Dashboard](dashboard.png.png) | ![Evidence review](evidence-review.png.png) |
 
-| Standards matrix | Arabic (right-to-left) view |
+| Arabic (right-to-left) view | Light mode |
 |---|---|
-| ![Standards matrix](screenshots/standards-matrix.png) | ![Arabic view](screenshots/arabic-view.png) |
+| ![Arabic view](arabic-view.png.png) | ![Light mode](white-mode.png.png) |
+
+| More screens | |
+|---|---|
+| ![Dashboard view 2](dashboard2.png.png) | ![Dashboard view 3](dashboard3.png.png) |
 
 ## Features
 
