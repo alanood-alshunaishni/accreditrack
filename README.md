@@ -50,6 +50,12 @@ AccrediTrack focuses on the **Management of Information (MOI)** chapter: **12 st
 | Database | SQLite with Prisma ORM |
 | Authentication | NextAuth |
 
+## My role
+
+- **Requirements:** reviewed and organized the hospital's paper policy documents and mapped them to the CBAHI standards, defining the data the platform needed.
+- **Front end:** built the user interface across all nine modules, including the full right-to-left Arabic layout and dark mode.
+- **Database:** worked on the Prisma/SQLite data model for standards, sub-standards, policies and evidence.
+
 ## How I worked
 
 - **Agile Scrum:** features were delivered in short iterations. The staff interview module was added after feedback from my supervisor.
